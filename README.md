@@ -1,4 +1,5 @@
-# 根据大佬 https://github.com/MG4-Playground/ 项目使用豆包修改
+# # 根据大佬的 [MG4-Playground 原项目](https://github.com/MG4-Playground/MG4-APK-Injector) 使用豆包修改
+
 
 # macOS 全新安装操作指南
 
