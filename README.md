@@ -1,3 +1,5 @@
+# 根据大佬https://github.com/MG4-Playground/项目使用豆包修改
+
 # macOS 全新安装操作指南
 
 > 对应 Windows 版的 `docs/02-Windows10全新安装操作指南.md`。
