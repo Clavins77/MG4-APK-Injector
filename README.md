@@ -1,4 +1,4 @@
-# # 根据大佬 [MG4-Playground](https://github.com/MG4-Playground/MG4-APK-Injector) 原项目,使用豆包修改,自测使用正常
+# 根据大佬 [MG4-Playground](https://github.com/MG4-Playground/MG4-APK-Injector) 原项目,使用豆包修改,自测使用正常
 
 
 # macOS 全新安装操作指南
